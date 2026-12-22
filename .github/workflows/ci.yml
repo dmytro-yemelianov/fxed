@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  EXACT: std,pfxr,bfxr,footstep,playback,serde
+
+jobs:
+  # GitHub's own runners only: a public repository runs strangers' pull requests.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.88.0
+        with:
+          components: clippy, rustfmt
+          targets: wasm32-unknown-unknown
+      - run: cargo fmt --check
+      - run: cargo clippy --features "$EXACT" -- -D warnings
+      - run: cargo clippy --features "$EXACT,embedded" -- -D warnings
+      - run: cargo test --features "$EXACT" --no-fail-fast
+      # `embedded` changes the output on purpose, so it is tested on its own.
+      - run: cargo test --features "$EXACT,embedded" --no-fail-fast
+      - run: cargo build --target wasm32-unknown-unknown --no-default-features --features pfxr

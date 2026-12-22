@@ -1,0 +1,9 @@
+{
+  "name": "rfxr-oracle",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "playwright": "^1.48.0"
+  }
+}

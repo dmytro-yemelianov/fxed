@@ -1,0 +1,292 @@
+{
+  "0": {
+    "1": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "42": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "1337": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "11111": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "22222": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "65535": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "2147483647": {
+      "masterVolume": 0.5,
+      "terrain": 0,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    }
+  },
+  "1": {
+    "1": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "42": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "1337": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "11111": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "22222": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "65535": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "2147483647": {
+      "masterVolume": 0.5,
+      "terrain": 1,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    }
+  },
+  "2": {
+    "1": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "42": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "1337": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "11111": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "22222": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "65535": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "2147483647": {
+      "masterVolume": 0.5,
+      "terrain": 2,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    }
+  },
+  "3": {
+    "1": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "42": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "1337": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "11111": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "22222": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "65535": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "2147483647": {
+      "masterVolume": 0.5,
+      "terrain": 3,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    }
+  },
+  "4": {
+    "1": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "42": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "1337": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "11111": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "22222": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "65535": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    },
+    "2147483647": {
+      "masterVolume": 0.5,
+      "terrain": 4,
+      "heel": 0.5,
+      "roll": 0.5,
+      "ball": 0.5,
+      "swiftness": 0.5
+    }
+  }
+}

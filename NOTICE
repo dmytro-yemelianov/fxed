@@ -1,0 +1,10 @@
+rfxr contains work derived from the following MIT-licensed projects:
+
+  bfxr2 — Copyright (c) 2021 Stephen Lavelle
+  https://github.com/increpare/bfxr2
+
+  pfxr — Copyright (c) 2025 Charles Cailleteau
+  https://github.com/achtaitaipai/pfxr
+
+The synthesis approach originates with sfxr by Tomas Pettersson (DrPetter).
+The footstep physical model originates with Obiwannabe's PureData patches.

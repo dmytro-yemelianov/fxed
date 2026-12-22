@@ -1,0 +1,47 @@
+[package]
+name = "rfxr"
+description = "Retro game sound-effect synthesis — pfxr, bfxr, and Footsteppr engines"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+# The workspace forbids unsafe_code outright, which is correct for the library
+# but cannot be overridden even locally with `#![allow(...)]` (`forbid` never
+# yields to an in-crate allow — that's what distinguishes it from `deny`).
+# tests/heap.rs needs a hand-written `unsafe impl GlobalAlloc` to track peak
+# heap, so this package restates the workspace lints with unsafe_code
+# downgraded to `deny`. Nothing under src/ uses unsafe, so this does not
+# relax the guarantee for the library itself — it only lets that one dev-only
+# test file opt out explicitly via `#![allow(unsafe_code)]`.
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "deny"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+must_use_candidate = "allow"
+
+[dependencies]
+libm = "0.2"
+serde = { version = "1", optional = true, default-features = false, features = ["derive", "alloc"] }
+
+[features]
+default = ["std", "pfxr"]
+std = []
+pfxr = []
+bfxr = []
+footstep = []
+playback = ["std"]
+# Trade memory for exactness on microcontrollers. Off by default; turning it on
+# changes output and is documented in docs/PARITY.md.
+embedded = []
+
+[dev-dependencies]
+serde_json = "1"
+
+[build-dependencies]
+libm = "0.2"
+
